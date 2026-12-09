@@ -78,7 +78,7 @@ The EKF is used to combine measurements from multiple sensors and produce a reli
 
 **Average error between raw GPS and EKF output: 5.13 meters**
 
-
+[![Architecture diagram of laxmisanjaybadiger899-git/-imu-data-acquisition-and-sensor-fusion](https://gitdiagram.com/laxmisanjaybadiger899-git/-imu-data-acquisition-and-sensor-fusion/diagram.png)](https://gitdiagram.com/laxmisanjaybadiger899-git/-imu-data-acquisition-and-sensor-fusion?utm_source=readme&utm_medium=picture)
 
 
 ## Applications
